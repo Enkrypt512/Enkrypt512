@@ -16,7 +16,7 @@ I like gaming, music and programming. I play Celeste and Minecraft, listen to Ra
 
 I make things, then break them, try to fix them, and break them even harder.
 
-Look at my website!: (or don't) https://enkrypt.neocities.org/
+Look at my website! (or don't): https://enkrypt.neocities.org/
 
 ---
 
