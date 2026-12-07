@@ -30,8 +30,8 @@ Look at my website! (or don't): https://enkrypt.neocities.org/
 
 ## GitHub stats
 
-![Enkrypt's GitHub stats](https://github-readme-stats.vercel.app/api?username=Enkrypt512&show_icons=true&theme=dracula&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Enkrypt512&layout=compact&theme=dracula&hide_border=true)
+![Enkrypt's GitHub stats](./profile/stats.svg)
+![Top languages](profile/top-langs.svg)
 
 ---
 
