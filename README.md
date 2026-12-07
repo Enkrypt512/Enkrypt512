@@ -10,7 +10,7 @@
 - **Enkrypt512**
 - **Enkrypt225**
 
-**he/him**. I code in **GDScript**, **C#**, **Python**.
+I code in **GDScript**, **C#**, **Python**.
 
 I like gaming, music and programming. I play Celeste and Minecraft, listen to Radiohead, and generally hang out in the Celeste discord.
 
