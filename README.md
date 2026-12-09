@@ -39,5 +39,6 @@ Look at my website! (or don't): https://enkrypt.neocities.org/
 
 - **Cool Movement Game**: a game with movement in it, and it's cool (i think). [GitHub](https://github.com/Enkrypt512/Cool-Movement-Game) / [itch.io](https://enkrypt225.itch.io/cool-movement-game)
 - **Olympus**: the Celeste mod manager. I have contributed to it, and the dev team are cool people. [GitHub](https://github.com/Enkrypt512/Olympus)
+- **Lingua**: a local desktop app for practicing languages with AI-generated multiple-choice exercises. WIP, but its getting there. [GitHub](https://github.com/Enkrypt512/Lingua)
 
 Thanks for stopping by! Go poke around my other stuff (or don't)
